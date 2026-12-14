@@ -1,5 +1,19 @@
 # Changelog
 
+## AntiContekExam v4.40
+Tanggal: 14 Desember 2026
+
+APLIKASI SISWA
+- Versi dipertahankan pada v4.40 (versionCode 440).
+- Menu Scan QR kini menyediakan pilihan scan menggunakan kamera atau impor QR dari galeri.
+- Impor dari galeri memakai pemilih gambar Android; akses baca hanya untuk gambar yang dipilih.
+- Perbaikan pengaturan tata letak menu untuk menghindari crash saat memilih 2, 3, atau 4 kolom.
+- Footer diperlebar penuh ke sisi kiri dan kanan area tampilan.
+- Motif batik footer dapat berubah acak: Kawung, Parang, atau Mega Mendung.
+
+APLIKASI ADMIN
+- Versi dipertahankan pada v4.40 (versionCode 440).
+- 
 ## v4.39
 
 Format kode ujian tidak berubah: kode yang dibuat dengan v4.38 tetap berlaku.
